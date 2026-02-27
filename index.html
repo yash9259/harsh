@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hardsh Thacker | UI/UX Designer</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:#e5e7eb;
+    margin:0;
+}
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:30px;
+}
+h1{
+    text-align:center;
+    color:#38bdf8;
+}
+.subtitle{
+    text-align:center;
+    color:#94a3b8;
+    max-width:850px;
+    margin:15px auto 30px;
+}
+
+/* Filters */
+.filters{
+    text-align:center;
+    margin-bottom:25px;
+}
+.filters button{
+    background:#1e293b;
+    color:#e5e7eb;
+    border:none;
+    padding:10px 16px;
+    margin:5px;
+    border-radius:6px;
+    cursor:pointer;
+}
+.filters button.active,
+.filters button:hover{
+    background:#38bdf8;
+    color:#000;
+}
+
+/* Projects */
+.project{
+    background:#1e293b;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+.project a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+.project p{
+    margin:6px 0;
+}
+.tech{
+    color:#94a3b8;
+    font-size:14px;
+}
+
+.footer{
+    text-align:center;
+    margin-top:40px;
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>🎨 Hardsh Thacker – UI/UX Portfolio</h1>
+<p class="subtitle">
+UI/UX Designer with <strong>5+ years of experience</strong> crafting clean, modern, and user-focused digital interfaces for brands, businesses, and platforms.
+</p>
+
+<div class="filters">
+<button class="active" onclick="filterProjects('all', event)">All</button>
+<button onclick="filterProjects('ui', event)">UI Design</button>
+<button onclick="filterProjects('ux', event)">UX</button>
+<button onclick="filterProjects('web', event)">Web</button>
+<button onclick="filterProjects('ecommerce', event)">E-commerce</button>
+</div>
+
+<!-- WORK -->
+
+<div class="project ui ux web">
+<b>Swaminarayan Faith</b><br>
+<a href="https://www.swaminarayan.faith/" target="_blank">Visit Website</a>
+<p class="tech">UI Design, UX Structure, Visual Hierarchy | <strong>Role:</strong> UI/UX Designer</p>
+</div>
+
+<div class="project ui ux web">
+<b>Bhuj Dham 2010</b><br>
+<a href="https://bhujdham2010.com/" target="_blank">Visit Website</a>
+<p class="tech">UI Design, Content Layout, Navigation Flow | <strong>Role:</strong> UI/UX Designer</p>
+</div>
+
+<div class="project ui web">
+<b>The Yellow Bells – Interior Design Studio</b><br>
+<a href="https://theyellowbells.com/" target="_blank">Visit Website</a>
+<p class="tech">Visual UI, Brand-focused Design, Web Layouts | <strong>Role:</strong> UI/UX Designer</p>
+</div>
+
+<div class="project ui ux web">
+<b>Kutch Culture</b><br>
+<a href="http://kutchculture.com/" target="_blank">Visit Website</a>
+<p class="tech">UI Design, UX Flow, Responsive Web Design | <strong>Role:</strong> UI/UX Designer</p>
+</div>
+
+<div class="project ui ux web">
+<b>Jalaram Home Services</b><br>
+<a href="https://www.jalaramhomeservices.in/" target="_blank">Visit Website</a>
+<p class="tech">UX Flow, UI Components, Service Listing Design | <strong>Role:</strong> UI/UX Designer</p>
+</div>
+
+<div class="project ui ecommerce">
+<b>Handicrafts of Kutch</b><br>
+<a href="https://handicraftsofkutch.com/" target="_blank">Visit Website</a>
+<p class="tech">E-commerce UI, Product Pages, Mobile UX | <strong>Role:</strong> UI/UX Designer</p>
+</div>
+
+<div class="project ui ecommerce">
+<b>Khushbu Jewellers</b><br>
+<a href="https://khushbujewellers.com/" target="_blank">Visit Website</a>
+<p class="tech">Premium UI, Jewelry Store UX | <strong>Role:</strong> UI/UX Designer</p>
+</div>
+
+<div class="project ui web">
+<b>Rachana International</b><br>
+<a href="https://www.rachanainternational.com/" target="_blank">Visit Website</a>
+<p class="tech">Corporate UI, Responsive Layout | <strong>Role:</strong> UI Designer</p>
+</div>
+
+<div class="project ui web">
+<b>Bhavani Security</b><br>
+<a href="https://bhavanisecurity.in/" target="_blank">Visit Website</a>
+<p class="tech">Corporate Website UI | <strong>Role:</strong> UI Designer</p>
+</div>
+
+<div class="footer">
+© 2026 Hardsh Thacker | UI/UX Designer
+</div>
+
+</div>
+
+<script>
+function filterProjects(type, event){
+    let projects = document.querySelectorAll('.project');
+    let buttons = document.querySelectorAll('.filters button');
+    buttons.forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+    projects.forEach(project => {
+        project.style.display = (type === 'all' || project.classList.contains(type)) ? 'block' : 'none';
+    });
+}
+</script>
+
+</body>
+</html>
