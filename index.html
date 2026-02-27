@@ -6,71 +6,132 @@
 <title>Harsh Thacker | UI/UX Designer</title>
 
 <style>
-body{
-    font-family: Arial, sans-serif;
-    background:#0f172a;
-    color:#e5e7eb;
-    margin:0;
+:root{
+    --bg:#0b0f1a;
+    --card:#121829;
+    --accent:#7c7cff;
+    --accent-soft:#a5b4fc;
+    --text:#e5e7eb;
+    --muted:#9ca3af;
 }
+
+*{box-sizing:border-box}
+
+body{
+    margin:0;
+    font-family: "Inter", Arial, sans-serif;
+    background: radial-gradient(circle at top, #141b34, #070b14);
+    color:var(--text);
+}
+
+/* Layout */
 .container{
     max-width:1100px;
     margin:auto;
-    padding:30px;
+    padding:60px 24px;
 }
+
+/* Header */
 h1{
     text-align:center;
-    color:#38bdf8;
+    font-size:40px;
+    background: linear-gradient(90deg, var(--accent), #22d3ee);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation: fadeDown 1s ease;
 }
+
 .subtitle{
     text-align:center;
-    color:#94a3b8;
+    color:var(--muted);
     max-width:850px;
-    margin:15px auto 30px;
+    margin:18px auto 40px;
+    font-size:16px;
+    line-height:1.6;
+    animation: fadeDown 1.2s ease;
 }
 
 /* Filters */
 .filters{
     text-align:center;
-    margin-bottom:25px;
+    margin-bottom:40px;
+    animation: fadeIn 1.4s ease;
 }
 .filters button{
-    background:#1e293b;
-    color:#e5e7eb;
-    border:none;
-    padding:10px 16px;
-    margin:5px;
-    border-radius:6px;
+    background:rgba(255,255,255,0.05);
+    color:var(--text);
+    border:1px solid rgba(255,255,255,0.08);
+    padding:10px 18px;
+    margin:6px;
+    border-radius:999px;
     cursor:pointer;
+    transition:all .3s ease;
 }
-.filters button.active,
-.filters button:hover{
-    background:#38bdf8;
+.filters button:hover,
+.filters button.active{
+    background:var(--accent);
     color:#000;
+    box-shadow:0 0 20px rgba(124,124,255,.4);
 }
 
-/* Projects */
+/* Project Card */
 .project{
-    background:#1e293b;
-    padding:20px;
-    margin-bottom:20px;
-    border-radius:10px;
+    background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+    backdrop-filter: blur(12px);
+    border:1px solid rgba(255,255,255,.08);
+    padding:24px;
+    margin-bottom:24px;
+    border-radius:18px;
+    transform:translateY(30px);
+    opacity:0;
+    animation: cardReveal .8s ease forwards;
+    transition:all .35s ease;
 }
+.project:hover{
+    transform:translateY(-6px) scale(1.01);
+    box-shadow:0 20px 50px rgba(0,0,0,.5);
+}
+
+.project b{
+    font-size:18px;
+}
+
 .project a{
-    color:#38bdf8;
+    display:inline-block;
+    margin:6px 0 10px;
+    color:var(--accent-soft);
     text-decoration:none;
+    font-size:14px;
 }
-.project p{
-    margin:6px 0;
+.project a:hover{
+    text-decoration:underline;
 }
+
 .tech{
-    color:#94a3b8;
+    color:var(--muted);
     font-size:14px;
 }
 
+/* Footer */
 .footer{
     text-align:center;
-    margin-top:40px;
-    color:#94a3b8;
+    margin-top:60px;
+    color:var(--muted);
+    font-size:14px;
+    animation: fadeIn 2s ease;
+}
+
+/* Animations */
+@keyframes fadeDown{
+    from{opacity:0; transform:translateY(-20px)}
+    to{opacity:1; transform:none}
+}
+@keyframes fadeIn{
+    from{opacity:0}
+    to{opacity:1}
+}
+@keyframes cardReveal{
+    to{opacity:1; transform:none}
 }
 </style>
 </head>
@@ -78,9 +139,9 @@ h1{
 <body>
 <div class="container">
 
-<h1>🎨 Hardsh Thacker – UI/UX Portfolio</h1>
+<h1>Harsh Thakkar</h1>
 <p class="subtitle">
-UI/UX Designer with <strong>5+ years of experience</strong> crafting clean, modern, and user-focused digital interfaces for brands, businesses, and platforms.
+UI/UX Designer with <strong>5+ years of experience</strong> creating refined, intuitive, and visually balanced digital experiences across web platforms.
 </p>
 
 <div class="filters">
@@ -96,59 +157,47 @@ UI/UX Designer with <strong>5+ years of experience</strong> crafting clean, mode
 <div class="project ui ux web">
 <b>Swaminarayan Faith</b><br>
 <a href="https://www.swaminarayan.faith/" target="_blank">Visit Website</a>
-<p class="tech">UI Design, UX Structure, Visual Hierarchy | <strong>Role:</strong> UI/UX Designer</p>
+<p class="tech">UI Design · UX Structure · Visual Hierarchy</p>
 </div>
 
 <div class="project ui ux web">
 <b>Bhuj Dham 2010</b><br>
 <a href="https://bhujdham2010.com/" target="_blank">Visit Website</a>
-<p class="tech">UI Design, Content Layout, Navigation Flow | <strong>Role:</strong> UI/UX Designer</p>
+<p class="tech">UI Design · Content Layout · Navigation Flow</p>
 </div>
 
 <div class="project ui web">
-<b>The Yellow Bells – Interior Design Studio</b><br>
+<b>The Yellow Bells</b><br>
 <a href="https://theyellowbells.com/" target="_blank">Visit Website</a>
-<p class="tech">Visual UI, Brand-focused Design, Web Layouts | <strong>Role:</strong> UI/UX Designer</p>
+<p class="tech">Visual UI · Brand-focused Web Design</p>
 </div>
 
 <div class="project ui ux web">
 <b>Kutch Culture</b><br>
 <a href="http://kutchculture.com/" target="_blank">Visit Website</a>
-<p class="tech">UI Design, UX Flow, Responsive Web Design | <strong>Role:</strong> UI/UX Designer</p>
+<p class="tech">UI Design · UX Flow · Responsive Layouts</p>
 </div>
 
 <div class="project ui ux web">
 <b>Jalaram Home Services</b><br>
 <a href="https://www.jalaramhomeservices.in/" target="_blank">Visit Website</a>
-<p class="tech">UX Flow, UI Components, Service Listing Design | <strong>Role:</strong> UI/UX Designer</p>
+<p class="tech">UX Flow · UI Components · Service Interface</p>
 </div>
 
 <div class="project ui ecommerce">
 <b>Handicrafts of Kutch</b><br>
 <a href="https://handicraftsofkutch.com/" target="_blank">Visit Website</a>
-<p class="tech">E-commerce UI, Product Pages, Mobile UX | <strong>Role:</strong> UI/UX Designer</p>
+<p class="tech">E-commerce UI · Product UX · Mobile Design</p>
 </div>
 
 <div class="project ui ecommerce">
 <b>Khushbu Jewellers</b><br>
 <a href="https://khushbujewellers.com/" target="_blank">Visit Website</a>
-<p class="tech">Premium UI, Jewelry Store UX | <strong>Role:</strong> UI/UX Designer</p>
-</div>
-
-<div class="project ui web">
-<b>Rachana International</b><br>
-<a href="https://www.rachanainternational.com/" target="_blank">Visit Website</a>
-<p class="tech">Corporate UI, Responsive Layout | <strong>Role:</strong> UI Designer</p>
-</div>
-
-<div class="project ui web">
-<b>Bhavani Security</b><br>
-<a href="https://bhavanisecurity.in/" target="_blank">Visit Website</a>
-<p class="tech">Corporate Website UI | <strong>Role:</strong> UI Designer</p>
+<p class="tech">Premium UI · Jewelry Store UX</p>
 </div>
 
 <div class="footer">
-© 2026 Hardsh Thacker | UI/UX Designer
+© 2026 Hardsh Thacker · UI/UX Designer
 </div>
 
 </div>
@@ -159,8 +208,11 @@ function filterProjects(type, event){
     let buttons = document.querySelectorAll('.filters button');
     buttons.forEach(btn => btn.classList.remove('active'));
     event.target.classList.add('active');
-    projects.forEach(project => {
-        project.style.display = (type === 'all' || project.classList.contains(type)) ? 'block' : 'none';
+
+    projects.forEach(p=>{
+        p.style.display =
+          (type === 'all' || p.classList.contains(type))
+          ? 'block' : 'none';
     });
 }
 </script>
